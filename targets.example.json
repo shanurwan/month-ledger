@@ -1,0 +1,18 @@
+{
+ "companies": {
+  "Acme": [
+   "acme",
+   "acme-demo"
+  ],
+  "Globex": [
+   "globex",
+   "globex-drills"
+  ]
+ },
+ "ats": "(careers|jobs\\.|/jobs/|apply)",
+ "hackathon": "(hackathon)",
+ "social": "(/feed|/messaging|/notifications|/home\\b)",
+ "own": "(github\\.com/your-user|your-site\\.example)",
+ "oss_path": "github\\.com/(?!your-user)[\\w.-]+/[\\w.-]+/(pull|issues|discussions)",
+ "apply_paths": "^(resume|cv)|cover"
+}
