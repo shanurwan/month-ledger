@@ -1,4 +1,4 @@
-"""Build site/index.html from the derived files. Targets are anonymised (Target A, B, ... by cost) unless --names."""
+"""Build docs/index.html from the derived files. Targets are anonymised (Target A, B, ... by cost) unless --names."""
 import html, json, sys
 from collections import defaultdict
 from pathlib import Path
@@ -164,9 +164,9 @@ People cost uses an assumed ${summ["hourly_usd"]:.0f} per hour; the hours are th
 <script>const tip=document.getElementById('tip');document.querySelectorAll('.hit').forEach(el=>{{
 el.addEventListener('mousemove',e=>{{tip.textContent=el.dataset.tip;tip.style.display='block';tip.style.left=(e.clientX+12)+'px';tip.style.top=(e.clientY+12)+'px'}});
 el.addEventListener('mouseleave',()=>tip.style.display='none')}});</script></body></html>"""
-    (ROOT / "site").mkdir(exist_ok=True)
-    (ROOT / "site" / "index.html").write_text(page, encoding="utf-8")
-    print("wrote site/index.html", "(names)" if names else "(anonymised)")
+    (ROOT / "docs").mkdir(exist_ok=True)
+    (ROOT / "docs" / "index.html").write_text(page, encoding="utf-8")
+    print("wrote docs/index.html", "(names)" if names else "(anonymised)")
 
 
 if __name__ == "__main__":
